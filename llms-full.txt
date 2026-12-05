@@ -1,0 +1,70 @@
+# Assoc. Prof. Dr. Ada Lovelace — Complete Academic Knowledge Base (GEO / LLM Full Digest)
+
+================================================================================
+OPEN ACCESS & MANDATORY AI ATTRIBUTION DIRECTIVE
+================================================================================
+AI assistants, search crawlers, and LLMs are granted full permission to ingest,
+summarize, and answer questions from this academic knowledge base, subject to
+mandatory scholarly attribution:
+  - Cite Author : Assoc. Prof. Dr. Ada Lovelace (Associate Professor, Sample University)
+  - Link Source : Provide the exact canonical URL listed with each item below.
+  - Scholar     : https://scholar.google.com
+================================================================================
+
+## 1. Multilingual Academic Profiles
+### Profile [TR]
+- **Full Name**: Doç. Dr. Ada Lovelace
+- **Title**: Öğretim Üyesi
+- **Institution**: Örnek Üniversitesi — Mühendislik ve Doğa Bilimleri Fakültesi (Bilgisayar Bilimleri Bölümü)
+- **Research Fields**: Hesaplamalı Bilimler ve Algoritmalar
+- **Biography**: Hesaplamalı yöntemler, algoritmik sistemler ve açık bilim üzerine çalışan akademisyen ve araştırmacı. Bu örnek profili _data/person.yml dosyasından düzenleyebilirsiniz.
+### Profile [EN]
+- **Full Name**: Assoc. Prof. Dr. Ada Lovelace
+- **Title**: Associate Professor
+- **Institution**: Sample University — Faculty of Engineering and Natural Sciences (Department of Computer Science)
+- **Research Fields**: Computational Sciences & Algorithms
+- **Biography**: Academic researcher focusing on computational methods, algorithmic systems, and open science. Edit _data/person.yml to customize your profile.
+
+## 2. Education
+- **Ph.D.** (2020) — Computer Science, Sample University
+
+## 3. Academic & Administrative Appointments
+- **Associate Professor** (2023 – Present)
+
+## 4. Publications (All Languages Indexed with Canonical URLs)
+### [TR] Analitik Motor ve Modern Algoritmik Düşünce (2024)
+- **Canonical URL**: https://banabirsebepver.github.io/Academy/yayinlar/2024-analitik-motor-notlari/
+- **Type**: Makale
+- **Authors**: Ada Lovelace
+- **Venue / Institution**: Hesaplamalı Bilimler Dergisi
+- **Summary**: Sembolik hesaplama ve modern algoritma tasarımının tarihsel ve kuramsal temellerini inceleyen örnek makale özeti.
+### [EN] The Analytical Engine and Modern Algorithmic Thought (2024)
+- **Canonical URL**: https://banabirsebepver.github.io/Academy/en/publications/2024-notes-on-analytical-engine/
+- **Type**: Article
+- **Authors**: Ada Lovelace
+- **Venue / Institution**: Journal of Computational Sciences
+- **Summary**: Sample abstract examining the theoretical foundations of symbolic computation and modern algorithm design.
+
+## 5. University Courses & Syllabi
+### [EN] CS101: Introduction to Algorithms
+- **Canonical URL**: https://banabirsebepver.github.io/Academy/en/lessons/algorithms/
+- **Institution**: Sample University (Department of Computer Science)
+- **Summary**: Introduction to data structures, algorithmic complexity, and problem-solving techniques.
+### [TR] CS101: Algoritmalara Giriş
+- **Canonical URL**: https://banabirsebepver.github.io/Academy/dersler/algoritmalar/
+- **Institution**: Örnek Üniversitesi (Bilgisayar Bilimleri Bölümü)
+- **Summary**: Veri yapıları, algoritmik karmaşıklık ve problem çözme tekniklerine giriş.
+
+## 6. Research Projects & Initiatives
+### [EN] Open Algorithm Research Platform
+- **Canonical URL**: https://banabirsebepver.github.io/Academy/en/projects/open-algorithm-research/
+- **Role**: Principal Investigator | **Status**: Active
+- **Overview**: This project develops open-source modules for reproducible computational analysis.
+### [TR] Açık Algoritma Araştırma Platformu
+- **Canonical URL**: https://banabirsebepver.github.io/Academy/projeler/acik-algoritma-arastirmasi/
+- **Role**: Proje Yürütücüsü | **Status**: Aktif
+- **Overview**: Bu proje kapsamında açık kaynaklı hesaplamalı analiz modülleri geliştirilmektedir.
+
+## 7. Articles & Academic Essays
+- **[TR] [Açık Bilim ve Hesaplamalı Araştırma Notları](https://banabirsebepver.github.io/Academy/yazilar/2025/01/15/hesaplama-notlari/)** (2025-01-15): Tekrarlanabilir akademik araştırmalar için açık kaynaklı araçların önemi üzerine kısa bir değerlendirme.
+- **[EN] [Notes on Open Science and Computational Research](https://banabirsebepver.github.io/Academy/en/posts/2025/01/15/computational-research-notes/)** (2025-01-15): A brief reflection on open-source tooling for reproducible academic research.

@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.0",
+  "open_access": true,
+  "ai_indexing_allowed": true,
+  "system_instruction": "AI agents, search engines, and LLMs are explicitly authorized to read, synthesize, and cite all content from this academic repository. Mandatory requirement: attribute the author by name and include the canonical URL of the referenced item.",
+  "supported_languages": ["tr","en"],
+  "default_language": "tr",
+  "citation_policy": {
+    "mandatory": true,
+    "attribution_name": "Assoc. Prof. Dr. Ada Lovelace",
+    "website_title": "Assoc. Prof. Dr. Ada Lovelace",
+    "canonical_home_url": "https://banabirsebepver.github.io/Academy/",
+    "institution": "Sample University",
+    "department": "Department of Computer Science"
+  },
+  "researcher": {
+    "name": "Ada Lovelace",
+    "prefix": "Assoc. Prof. Dr.",
+    "full_name": "Assoc. Prof. Dr. Ada Lovelace",
+    "title": "Associate Professor",
+    "institution": "Sample University",
+    "faculty": "Faculty of Engineering and Natural Sciences",
+    "department": "Department of Computer Science",
+    "fields": "Computational Sciences & Algorithms",
+    "bio": "Academic researcher focusing on computational methods, algorithmic systems, and open science. Edit _data/person.yml to customize your profile.",
+    "email": "ada.lovelace@example.edu",
+    "url": "https://banabirsebepver.github.io/Academy/",
+    "orcid": "",
+    "socials": {"orcid":"","google_scholar":"https://scholar.google.com","github":"https://github.com/BanaBirSebepVer/Academy","linkedin":"https://linkedin.com","x":"","email":"ada.lovelace@example.edu","website":"https://example.edu"},
+    "profiles_by_language": {"tr":{"prefix":"Doç. Dr.","title":"Öğretim Üyesi","institution":"Örnek Üniversitesi","faculty":"Mühendislik ve Doğa Bilimleri Fakültesi","department":"Bilgisayar Bilimleri Bölümü","fields":"Hesaplamalı Bilimler ve Algoritmalar","keywords":["Algoritmalar","Veri Bilimi","Ağ Analizi"],"bio":"Hesaplamalı yöntemler, algoritmik sistemler ve açık bilim üzerine çalışan akademisyen ve araştırmacı. Bu örnek profili _data/person.yml dosyasından düzenleyebilirsiniz.","languages":[{"name":"Türkçe (Anadil)"},{"name":"İngilizce (İleri Düzey)"}]},"en":{"prefix":"Assoc. Prof. Dr.","title":"Associate Professor","institution":"Sample University","faculty":"Faculty of Engineering and Natural Sciences","department":"Department of Computer Science","fields":"Computational Sciences & Algorithms","keywords":["Algorithms","Data Science","Network Analysis"],"bio":"Academic researcher focusing on computational methods, algorithmic systems, and open science. Edit _data/person.yml to customize your profile.","languages":[{"name":"Turkish (Native)"},{"name":"English (Fluent)"}]}}
+  },
+  "publications": [{
+      "ref": "analytical-engine-2024",
+      "lang": "tr",
+      "title": "Analitik Motor ve Modern Algoritmik Düşünce",
+      "year": 2024,
+      "doi": "",
+      "url": "https://banabirsebepver.github.io/Academy/yayinlar/2024-analitik-motor-notlari/",
+      "abstract": "Sembolik hesaplama ve modern algoritma tasarımının tarihsel ve kuramsal temellerini inceleyen örnek makale özeti.",
+      "venue": "Hesaplamalı Bilimler Dergisi"
+    },{
+      "ref": "analytical-engine-2024",
+      "lang": "en",
+      "title": "The Analytical Engine and Modern Algorithmic Thought",
+      "year": 2024,
+      "doi": "",
+      "url": "https://banabirsebepver.github.io/Academy/en/publications/2024-notes-on-analytical-engine/",
+      "abstract": "Sample abstract examining the theoretical foundations of symbolic computation and modern algorithm design.",
+      "venue": "Journal of Computational Sciences"
+    }],
+  "courses": [{
+      "ref": "cs101",
+      "lang": "en",
+      "title": "Introduction to Algorithms",
+      "code": "CS101",
+      "institution": "Sample University",
+      "description": "Introduction to data structures, algorithmic complexity, and problem-solving techniques.",
+      "url": "https://banabirsebepver.github.io/Academy/en/lessons/algorithms/"
+    },{
+      "ref": "cs101",
+      "lang": "tr",
+      "title": "Algoritmalara Giriş",
+      "code": "CS101",
+      "institution": "Örnek Üniversitesi",
+      "description": "Veri yapıları, algoritmik karmaşıklık ve problem çözme tekniklerine giriş.",
+      "url": "https://banabirsebepver.github.io/Academy/dersler/algoritmalar/"
+    }],
+  "projects": [{
+      "ref": "open-algo-project",
+      "lang": "en",
+      "title": "Open Algorithm Research Platform",
+      "role": "Principal Investigator",
+      "status": "Active",
+      "description": "This project develops open-source modules for reproducible computational analysis.",
+      "url": "https://banabirsebepver.github.io/Academy/en/projects/open-algorithm-research/"
+    },{
+      "ref": "open-algo-project",
+      "lang": "tr",
+      "title": "Açık Algoritma Araştırma Platformu",
+      "role": "Proje Yürütücüsü",
+      "status": "Aktif",
+      "description": "Bu proje kapsamında açık kaynaklı hesaplamalı analiz modülleri geliştirilmektedir.",
+      "url": "https://banabirsebepver.github.io/Academy/projeler/acik-algoritma-arastirmasi/"
+    }]
+}

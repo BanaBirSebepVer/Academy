@@ -2,13 +2,20 @@
 # SITE CONFIGURATION (_config.yml)
 # ==============================================================================
 # Personal & multilingual academic profile lives in `_data/person.yml`.
-# Collections, permalinks, locales, and SEO/GEO endpoints are inherited
-# automatically from `academy-theme`.
+# Collections, permalinks, locales, WebP image conversion, and SEO/GEO endpoints
+# are inherited automatically from `academy-theme` (`BanaBirSebepVer/academy-core`).
 # ==============================================================================
 
-url: "https://banabirsebepver.github.io/Academy/"
-baseurl: "/Academy/"
+url: "https://banabirsebepver.github.io"
+baseurl: "/Academy"
 theme: academy-theme
 
 default_lang: "tr"
 languages: ["tr", "en"]
+
+# Optional Theme Color Palette (Omit or leave empty to use academy-theme defaults)
+colors:
+  primary: "#03cc85"
+  secondary: "#03bb7a"
+  tertiary: "#2b2b36"
+  quaternary: "#3182ce"

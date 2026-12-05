@@ -7,9 +7,10 @@ Fork this repository (`BanaBirSebepVer/Academy`) to launch your personal multili
 ## Quick Start for Academicians
 
 1. **Fork** [`BanaBirSebepVer/Academy`](https://github.com/BanaBirSebepVer/Academy).
-2. Edit **`_data/person.yml`** with your name, prefix, titles, institution, social/ORCID accounts, and localized biographies.
-3. Edit **`_config.yml`** with your `url`, `baseurl`, and supported `languages`.
-4. Add or update your courses (`_lessons/`), publications (`_publications/`), projects (`_project/`), posts (`_posts/`), and CV items (`_educations/`, `_academic_positions/`, `_conferences/`).
+2. In your GitHub repository, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
+3. Edit **`_data/person.yml`** with your name, prefix, titles, institution, social/ORCID accounts, and localized biographies.
+4. Edit **`_config.yml`** with your `url`, `baseurl`, and supported `languages`.
+5. Add or update your courses (`_lessons/`), publications (`_publications/`), projects (`_project/`), posts (`_posts/`), and CV items (`_educations/`, `_academic_positions/`, `_conferences/`).
 
 ---
 

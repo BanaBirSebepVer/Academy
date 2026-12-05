@@ -16,29 +16,54 @@ concurrency:
 
 jobs:
   build:
+    name: Build Jekyll Site
     runs-on: ubuntu-latest
+    outputs:
+      pages_ready: ${{ steps.pages.outcome == 'success' }}
     env:
       CI: "true"
       JEKYLL_ENV: production
     steps:
-      - uses: actions/checkout@v4
-      - uses: ruby/setup-ruby@v1
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
           bundler-cache: true
-      - uses: actions/configure-pages@v5
+
+      - name: Setup GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+        continue-on-error: true
+        with:
+          enablement: true
+
       - name: Build Jekyll Site
-        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
-      - uses: actions/upload-pages-artifact@v3
+        run: |
+          if [ "${{ steps.pages.outcome }}" = "success" ]; then
+            bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+          else
+            echo "::notice::GitHub Pages is not enabled yet. Enable it under Settings -> Pages -> Source: GitHub Actions to publish."
+            bundle exec jekyll build
+          fi
+
+      - name: Upload Pages Artifact
+        if: steps.pages.outcome == 'success'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: ./_site
 
   deploy:
+    name: Deploy to GitHub Pages
+    if: needs.build.outputs.pages_ready == 'true'
     needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - id: deployment
+      - name: Deploy to GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4

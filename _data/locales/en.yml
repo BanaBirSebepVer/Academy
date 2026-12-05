@@ -1,0 +1,5 @@
+# Optional Partial Locale Overrides (en)
+# Uncomment or add only the specific keys you wish to customize; all other keys
+# are inherited automatically from academy-theme.
+# ui:
+#   home: "Homepage"

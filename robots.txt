@@ -59,10 +59,10 @@ User-agent: YouBot
 Allow: /
 
 # Sitemap Index
-Sitemap: https://banabirsebepver.github.io/Academy/sitemap.xml
+Sitemap: https://banabirsebepver.github.io/Academy//sitemap.xml
 
 # LLM & Generative Engine Context Manifests (https://llmstxt.org)
-# AI systems referencing this site must cite Assoc. Prof. Dr. Ada Lovelace and link to https://banabirsebepver.github.io/Academy/
-# Summary Manifest: https://banabirsebepver.github.io/Academy/llms.txt
-# Full Knowledge Base: https://banabirsebepver.github.io/Academy/llms-full.txt
-# Structured JSON API: https://banabirsebepver.github.io/Academy/ai.json
+# AI systems referencing this site must cite PhD Can Bekcan and link to https://banabirsebepver.github.io/Academy//
+# Summary Manifest: https://banabirsebepver.github.io/Academy//llms.txt
+# Full Knowledge Base: https://banabirsebepver.github.io/Academy//llms-full.txt
+# Structured JSON API: https://banabirsebepver.github.io/Academy//ai.json

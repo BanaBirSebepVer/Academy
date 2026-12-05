@@ -3,11 +3,11 @@
 # Single Source of Truth for identity, socials, ORCID, and multilingual profiles.
 # ==============================================================================
 
-name: "Ada Lovelace"
-username: "adalovelace"
-email: "ada.lovelace@example.edu"
+name: "Can Bekcan"
+username: "canbekcan"
+email: "can.bekcan@emu.edu.tr"
 country: "TR"
-avatar: "/assets/images/default-avatar.svg"
+avatar: "/assets/images/Can-Bekcan.jpg"
 favicon: "/assets/images/favicon.ico"
 
 socials:
@@ -16,32 +16,34 @@ socials:
   github: "https://github.com/BanaBirSebepVer/Academy"
   linkedin: "https://linkedin.com"
   x: ""
-  email: "ada.lovelace@example.edu"
-  website: "https://example.edu"
+  email: "can.bekcan@emu.edu.tr"
+  website: "https://canbekcan.com"
 
 profiles:
   tr:
-    prefix: "Doç. Dr."
-    title: "Öğretim Üyesi"
-    institution: "Örnek Üniversitesi"
-    faculty: "Mühendislik ve Doğa Bilimleri Fakültesi"
-    department: "Bilgisayar Bilimleri Bölümü"
-    fields: "Hesaplamalı Bilimler ve Algoritmalar"
+    prefix: "Dr"
+    title: "Öğretim Görevlisi"
+    institution: "Doğu Akdeniz Üniversitesi"
+    faculty: "İletişim Fakültesi"
+    department: "Yeni Medya ve Gazetecilik Bölümü"
+    fields: "Yeni Medya, Dijital Kültür ve Ağ Analizi"
     keywords: ["Algoritmalar", "Veri Bilimi", "Ağ Analizi"]
-    bio: "Hesaplamalı yöntemler, algoritmik sistemler ve açık bilim üzerine çalışan akademisyen ve araştırmacı. Bu örnek profili _data/person.yml dosyasından düzenleyebilirsiniz."
+    bio: "Medya sosyolojisi, hesaplamalı iletişim ve dijital teknolojinin kesişim noktasında çalışan bir akademisyen, dijital medya stratejisti ve BEKCAN Enstitüsü’nün kurucusuyum. Doğu Akdeniz Üniversitesi’nde Veri Gazeteciliği ve Sosyal Medya Veri Madenciliği gibi ileri düzey dersler vermiş olmanın getirdiği engin deneyimimle, misyonum öğrencilerin ve kuruluşların günümüzün ağ toplumunda yolunu bulabilmelerini sağlamaktır. Temel iletişim teorilerini derinlemesine kavramaktan modern video, fotoğraf ve veri çıkarma süreçlerini hayata geçirmeye kadar, etkili ve etik temellere dayanan dijital anlatılar oluşturmaya odaklanıyorum. Eğitim ve endüstri alanlarında devam eden yapay zeka devrimini aktif olarak analiz ederek, karmaşık dijital yapıları uygulamaya yönelik, gerçek hayatta kullanılabilir yetkinliklere dönüştürüyorum."
     languages:
       - name: "Türkçe (Anadil)"
       - name: "İngilizce (İleri Düzey)"
+      - name: "Fransızca (Başlangıç Düzeyi)"
 
   en:
-    prefix: "Assoc. Prof. Dr."
-    title: "Associate Professor"
-    institution: "Sample University"
-    faculty: "Faculty of Engineering and Natural Sciences"
-    department: "Department of Computer Science"
-    fields: "Computational Sciences & Algorithms"
+    prefix: "PhD"
+    title: "Senior Lecturer"
+    institution: "Eastern Mediterranean University"
+    faculty: "Faculty of Communication and Media Studies"
+    department: "New Media and Journalism Department"
+    fields: "New Media, Digital Culture, and Network Analysis"
     keywords: ["Algorithms", "Data Science", "Network Analysis"]
-    bio: "Academic researcher focusing on computational methods, algorithmic systems, and open science. Edit _data/person.yml to customize your profile."
+    bio: "I am an academic instructor, digital media strategist, and the Founder of BEKCAN Institute, working at the intersection of media sociology, computational communication, and digital technology. With extensive experience teaching advanced courses like Data Journalism and Social Media Data Mining at Eastern Mediterranean University, my mission is to empower students and organizations to navigate today’s network society. From mastering underlying communication theories to deploying modern video, photo, and data extraction pipelines, I focus on building impactful, ethically grounded digital narratives. I actively analyze the ongoing AI revolution in education and industry, turning complex digital structures into actionable, real-world competencies."
     languages:
       - name: "Turkish (Native)"
       - name: "English (Fluent)"
+      - name: "French (Beginner)"

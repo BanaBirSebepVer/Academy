@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# Academy Starter - Local Development & Build Runner
+# Academy - Local Development & Build Runner
 # Usage:
 #   ./serve.sh           -> Start live-reload server at http://localhost:4000
 #   ./serve.sh --build   -> Build static site into ./_site with local settings
@@ -14,7 +14,7 @@ fi
 BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$BASE_DIR"
 
-LOCAL_THEME_DIR="${ACADEMY_THEME_PATH:-$(cd "$BASE_DIR/.." && pwd)/Academy}"
+LOCAL_THEME_DIR="${ACADEMY_THEME_PATH:-$(cd "$BASE_DIR/.." && pwd)/academy-core}"
 if [ -f "$LOCAL_THEME_DIR/scripts/bundle_js.py" ]; then
   echo "[INFO] Local academy-theme detected at: $LOCAL_THEME_DIR"
   python3 "$LOCAL_THEME_DIR/scripts/bundle_js.py" --root "$LOCAL_THEME_DIR"

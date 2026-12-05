@@ -2,8 +2,8 @@
 
 Fork this repository (`BanaBirSebepVer/Academy`) to launch your personal multilingual academic CV, course syllabus portal, and publication archive powered by the [`academy-theme`](https://github.com/BanaBirSebepVer/academy-core) Jekyll 4.3+ gem.
 
-![Screen Record](screen-record.mp4)
-![Screen Record](screen-record.gif)
+![Screen Record](./screen-record.gif)
+
 ---
 
 ## Quick Start for Academicians

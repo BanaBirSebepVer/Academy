@@ -7,7 +7,7 @@
 # ==============================================================================
 
 url: "https://banabirsebepver.github.io/Academy/"
-baseurl: ""
+baseurl: "/Academy/"
 theme: academy-theme
 
 default_lang: "tr"

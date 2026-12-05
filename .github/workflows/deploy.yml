@@ -63,10 +63,7 @@ jobs:
               SITE_BASE="/${REPO}"
             fi
 
-            cat > _config-ci.yml <<EOF
-          url: "${SITE_ORIGIN}"
-          baseurl: "${SITE_BASE}"
-          EOF
+            printf 'url: "%s"\nbaseurl: "%s"\n' "${SITE_ORIGIN}" "${SITE_BASE}" > _config-ci.yml
             echo "[INFO] Auto-configured fork URL: ${SITE_ORIGIN}${SITE_BASE}"
           fi
 
@@ -85,7 +82,7 @@ jobs:
 
       - name: Upload Artifact (GitHub Actions Pages Mode)
         if: steps.pages_mode.outputs.build_type == 'workflow'
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./_site
 

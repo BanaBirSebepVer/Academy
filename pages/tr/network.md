@@ -56,7 +56,7 @@ active_nav: network
              id="versionStatusCard"
              data-local-version="{{ local_tag }}"
              data-local-date="{{ local_date }}"
-             data-upstream-url="https://raw.githubusercontent.com/BanaBirSebepVer/Academy/main/_data/version.yml"
+             data-upstream-url="https://raw.githubusercontent.com/BanaBirSebepVer/academy-core/main/_data/version.yml"
              data-msg-pill-uptodate="{{ locale.ui.version_pill_uptodate | default: 'Güncel' }}"
              data-msg-pill-update="{{ locale.ui.version_pill_update | default: 'Güncelle' }}"
              data-msg-pill-critical="{{ locale.ui.version_pill_critical | default: 'Kritik' }}"

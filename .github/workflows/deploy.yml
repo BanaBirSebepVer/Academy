@@ -25,7 +25,7 @@ jobs:
       JEKYLL_ENV: production
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
@@ -63,7 +63,10 @@ jobs:
               SITE_BASE="/${REPO}"
             fi
 
-            printf 'url: "%s"\nbaseurl: "%s"\nexclude:\n  - _config-ci.yml\n' "$SITE_ORIGIN" "$SITE_BASE" > _config-ci.yml
+            cat > _config-ci.yml <<EOF
+          url: "${SITE_ORIGIN}"
+          baseurl: "${SITE_BASE}"
+          EOF
             echo "[INFO] Auto-configured fork URL: ${SITE_ORIGIN}${SITE_BASE}"
           fi
 

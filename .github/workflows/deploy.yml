@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -16,10 +16,10 @@ concurrency:
 
 jobs:
   build:
-    name: Build Jekyll Site
+    name: Build Jekyll 4 Site
     runs-on: ubuntu-latest
     outputs:
-      pages_ready: ${{ steps.pages.outcome == 'success' }}
+      build_type: ${{ steps.pages_mode.outputs.build_type }}
     env:
       CI: "true"
       JEKYLL_ENV: production
@@ -33,31 +33,70 @@ jobs:
           ruby-version: "3.3"
           bundler-cache: true
 
-      - name: Setup GitHub Pages
-        id: pages
-        uses: actions/configure-pages@v5
-        continue-on-error: true
-        with:
-          enablement: true
-
-      - name: Build Jekyll Site
+      - name: Detect GitHub Pages Publishing Mode & Auto-Configure URLs
+        id: pages_mode
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ "${{ steps.pages.outcome }}" = "success" ]; then
-            bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
-          else
-            echo "::notice::GitHub Pages is not enabled yet. Enable it under Settings -> Pages -> Source: GitHub Actions to publish."
-            bundle exec jekyll build
+          OWNER="${GITHUB_REPOSITORY%/*}"
+          REPO="${GITHUB_REPOSITORY#*/}"
+          OWNER_LOWER="$(echo "$OWNER" | tr '[:upper:]' '[:lower:]')"
+          REPO_LOWER="$(echo "$REPO" | tr '[:upper:]' '[:lower:]')"
+
+          BUILD_TYPE="$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '.build_type' 2>/dev/null || echo "none")"
+          HTML_URL="$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '.html_url' 2>/dev/null || echo "")"
+          echo "build_type=${BUILD_TYPE}" >> "$GITHUB_OUTPUT"
+          echo "[INFO] Detected GitHub Pages build_type: ${BUILD_TYPE}"
+
+          # Auto-compute site url & baseurl when _config.yml still uses placeholder domain
+          if grep -q "yourdomain.edu" _config.yml 2>/dev/null; then
+            if [ -n "$HTML_URL" ] && [ "$HTML_URL" != "null" ]; then
+              # Strip trailing slash, extract origin and basepath
+              CLEAN_URL="${HTML_URL%/}"
+              SITE_ORIGIN="$(echo "$CLEAN_URL" | sed -E 's|(https?://[^/]+).*|\1|')"
+              SITE_BASE="$(echo "$CLEAN_URL" | sed -E 's|https?://[^/]+||')"
+            elif [ "$REPO_LOWER" = "${OWNER_LOWER}.github.io" ]; then
+              SITE_ORIGIN="https://${OWNER_LOWER}.github.io"
+              SITE_BASE=""
+            else
+              SITE_ORIGIN="https://${OWNER_LOWER}.github.io"
+              SITE_BASE="/${REPO}"
+            fi
+
+            printf 'url: "%s"\nbaseurl: "%s"\nexclude:\n  - _config-ci.yml\n' "$SITE_ORIGIN" "$SITE_BASE" > _config-ci.yml
+            echo "[INFO] Auto-configured fork URL: ${SITE_ORIGIN}${SITE_BASE}"
           fi
 
-      - name: Upload Pages Artifact
-        if: steps.pages.outcome == 'success'
+      - name: Configure GitHub Pages Environment
+        if: steps.pages_mode.outputs.build_type == 'workflow'
+        uses: actions/configure-pages@v5
+
+      - name: Build Site with Jekyll 4 & academy-theme
+        run: |
+          CONFIGS="_config.yml"
+          if [ -f "_config-ci.yml" ]; then
+            CONFIGS="${CONFIGS},_config-ci.yml"
+          fi
+          bundle exec jekyll build --config "${CONFIGS}"
+          touch ./_site/.nojekyll
+
+      - name: Upload Artifact (GitHub Actions Pages Mode)
+        if: steps.pages_mode.outputs.build_type == 'workflow'
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./_site
 
+      - name: Publish Built Site to gh-pages Branch (Branch Mode Fallback)
+        if: steps.pages_mode.outputs.build_type != 'workflow'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          keep_files: false
+
   deploy:
     name: Deploy to GitHub Pages
-    if: needs.build.outputs.pages_ready == 'true'
+    if: needs.build.outputs.build_type == 'workflow'
     needs: build
     runs-on: ubuntu-latest
     environment:

@@ -1,0 +1,47 @@
+# ==============================================================================
+# CENTRAL ACADEMICIAN PROFILE (_data/person.yml)
+# Single Source of Truth for identity, socials, ORCID, and multilingual profiles.
+# ==============================================================================
+
+name: "Ada Lovelace"
+username: "adalovelace"
+email: "ada.lovelace@example.edu"
+country: "TR"
+avatar: "/assets/images/default-avatar.svg"
+favicon: "/assets/images/favicon.ico"
+
+socials:
+  orcid: "" # Set e.g. "0000-0002-1825-0097" to scrape ORCID publications; leave "" to clear
+  google_scholar: "https://scholar.google.com"
+  github: "https://github.com/BanaBirSebepVer/Academy"
+  linkedin: "https://linkedin.com"
+  x: ""
+  email: "ada.lovelace@example.edu"
+  website: "https://example.edu"
+
+profiles:
+  tr:
+    prefix: "Doç. Dr."
+    title: "Öğretim Üyesi"
+    institution: "Örnek Üniversitesi"
+    faculty: "Mühendislik ve Doğa Bilimleri Fakültesi"
+    department: "Bilgisayar Bilimleri Bölümü"
+    fields: "Hesaplamalı Bilimler ve Algoritmalar"
+    keywords: ["Algoritmalar", "Veri Bilimi", "Ağ Analizi"]
+    bio: "Hesaplamalı yöntemler, algoritmik sistemler ve açık bilim üzerine çalışan akademisyen ve araştırmacı. Bu örnek profili _data/person.yml dosyasından düzenleyebilirsiniz."
+    languages:
+      - name: "Türkçe (Anadil)"
+      - name: "İngilizce (İleri Düzey)"
+
+  en:
+    prefix: "Assoc. Prof. Dr."
+    title: "Associate Professor"
+    institution: "Sample University"
+    faculty: "Faculty of Engineering and Natural Sciences"
+    department: "Department of Computer Science"
+    fields: "Computational Sciences & Algorithms"
+    keywords: ["Algorithms", "Data Science", "Network Analysis"]
+    bio: "Academic researcher focusing on computational methods, algorithmic systems, and open science. Edit _data/person.yml to customize your profile."
+    languages:
+      - name: "Turkish (Native)"
+      - name: "English (Fluent)"

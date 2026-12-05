@@ -1,0 +1,12 @@
+# ==============================================================================
+# LOCAL DEVELOPMENT CONFIGURATION (_config-local.yml)
+# ==============================================================================
+# Layered automatically on top of `_config.yml` by `./serve.sh` so all links,
+# assets, and canonical URLs resolve cleanly at http://localhost:4000.
+# ==============================================================================
+
+url: "http://localhost:4000"
+baseurl: ""
+
+analytics:
+  enabled: false

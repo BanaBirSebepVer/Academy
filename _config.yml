@@ -1,0 +1,14 @@
+# ==============================================================================
+# SITE CONFIGURATION (_config.yml)
+# ==============================================================================
+# Personal & multilingual academic profile lives in `_data/person.yml`.
+# Collections, permalinks, locales, and SEO/GEO endpoints are inherited
+# automatically from `academy-theme`.
+# ==============================================================================
+
+url: "https://yourdomain.edu"
+baseurl: ""
+theme: academy-theme
+
+default_lang: "tr"
+languages: ["tr", "en"]

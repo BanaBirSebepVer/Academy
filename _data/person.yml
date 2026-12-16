@@ -10,6 +10,9 @@ country: "TR"
 avatar: "/assets/images/Can-Bekcan.jpg"
 favicon: "/assets/images/favicon.ico"
 
+# Google Analytics (Optional - Example: "G-XXXXXXXXXX")
+google_analytics: ""
+
 socials:
   orcid: "" # Set e.g. "0000-0002-1825-0097" to scrape ORCID publications; leave "" to clear
   google_scholar: "https://scholar.google.com"

@@ -63,8 +63,7 @@ keywords:
 # Visual & Sorting
 image: "/assets/images/publications/crcp-2019.png"
 image_srcset: "/assets/images/publications/crcp-2019.png 214w, /assets/images/publications/crcp-2019.png 732w, /assets/images/publications/crcp-2019.png 768w, /assets/images/publications/crcp-2019.png 872w"
-image_width: 214
-image_height: 300
+
 order: 1
 ---
 

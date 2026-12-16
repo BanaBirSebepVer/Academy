@@ -57,7 +57,8 @@ bundle exec academy-verify --skip-network
 
 For step-by-step guides, system design, support, security, and contribution rules, see [`BanaBirSebepVer/academy-core`](https://github.com/BanaBirSebepVer/academy-core):
 
-- [TUTORIAL.md](https://github.com/BanaBirSebepVer/academy-core/blob/main/TUTORIAL.md) — Step-by-step guide for academicians (no coding needed)
+- [TUTORIAL.md](https://github.com/BanaBirSebepVer/academy-core/blob/main/TUTORIAL.md) — Step-by-step guide for academicians in English (zero coding needed)
+- [TUTORIAL.tr.md](https://github.com/BanaBirSebepVer/academy-core/blob/main/TUTORIAL.tr.md) — Akademisyenler için adım adım Türkçe kurulum ve yönetim rehberi (kodlama gerektirmez)
 - [ARCHITECTURE.md](https://github.com/BanaBirSebepVer/academy-core/blob/main/ARCHITECTURE.md) — How `Academy` and `academy-core` work together
 - [CONTRIBUTING.md](https://github.com/BanaBirSebepVer/academy-core/blob/main/CONTRIBUTING.md) — How to contribute improvements
 - [SUPPORT.md](https://github.com/BanaBirSebepVer/academy-core/blob/main/SUPPORT.md) — Common fixes and where to get help
